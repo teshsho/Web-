@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TOP26 — номинации музыкального 2026 года: топ-5 артистов, топ-5 треков, прорыв, мем песни и группа года.">
+  <title>TOP26 — номинации музыкального года</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Шапка: навигация всегда видна при прокрутке -->
+  <header class="site-header">
+    <a class="logo" href="#home">
+      <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M4 18c4-10 6 10 10 0s6 10 10 0 4-6 4-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>TOP<span class="logo__dot">26</span></span>
+    </a>
+
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul class="nav-list">
+        <li><a class="nav-link is-active" href="#home">Главная</a></li>
+        <li><a class="nav-link" href="#artists">Артисты</a></li>
+        <li><a class="nav-link" href="#tracks">Треки</a></li>
+        <li><a class="nav-link" href="#albums">Альбомы</a></li>
+        <li><a class="nav-link" href="#special">Номинации</a></li>
+        <li><a class="nav-link" href="#about">О премии</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <!-- Главный экран -->
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <p class="hero__kicker">Премия TOP26 · итоги 2026</p>
+        <h1 class="hero__title">Главные имена и треки <em>этого года</em></h1>
+        <p class="hero__lead">Шесть номинаций: пятёрки артистов, треков и альбомов плюс три специальных приза. Смотрите победителей и открывайте лучшее.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#tracks">Топ-5 треков</a>
+          <a class="btn btn--ghost" href="#artists">Топ-5 артистов</a>
+        </div>
+        <dl class="hero__stats">
+          <div><dt>Номинаций</dt><dd>6</dd></div>
+          <div><dt>Номинантов</dt><dd>18</dd></div>
+          <div><dt>Год</dt><dd>2026</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero__art" aria-hidden="true">
+        <div class="vinyl">
+          <div class="vinyl__label"><span>TOP 26</span></div>
+        </div>
+        <span class="hero__badge">№ 1<br>ГОДА</span>
+        <svg class="hero__note" viewBox="0 0 24 24" fill="currentColor"><path d="M9 18a3 3 0 1 1-2-2.83V5l11-2v10.17A3 3 0 1 1 17 13c-.35 0-.68.06-1 .17V5.4L9 6.9V18z"/></svg>
+        <div class="wave" id="wave"></div>
+      </div>
+    </section>
+
+    <!-- Номинация 1: топ-5 артистов года (ФЛЕКСБОКСЫ) -->
+    <section class="section section--flex" id="artists">
+      <div class="section__head">
+        <p class="section__kicker">Номинация 01</p>
+        <h2 class="section__title">Топ-5 артистов года</h2>
+        <p class="section__lead">Слушатели в месяц — данные Яндекс Музыки. Ссылка на карточке ведёт к артисту.</p>
+      </div>
+
+      <div class="artist-list">
+        <article class="artist-card">
+          <span class="rank">01</span>
+          <span class="winner">Победитель</span>
+          <img class="artist-card__cover" src="img/madk1d.webp" alt="Артист madk1d">
+          <div class="artist-card__body">
+            <h3>madk1d</h3>
+            <p>8 025 264 слушателя в месяц</p>
+            <a class="card__link" href="https://music.yandex.ru/artist/13992820" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </div>
+        </article>
+
+        <article class="artist-card">
+          <span class="rank">02</span>
+          <img class="artist-card__cover" src="img/villian.webp" alt="Артист VILLIAN">
+          <div class="artist-card__body">
+            <h3>VILLIAN</h3>
+            <p>7 086 954 слушателя в месяц</p>
+            <a class="card__link" href="https://music.yandex.ru/artist/24322167" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </div>
+        </article>
+
+        <article class="artist-card">
+          <span class="rank">03</span>
+          <img class="artist-card__cover" src="img/hasky.jpg" alt="Артист Хаски">
+          <div class="artist-card__body">
+            <h3>Хаски</h3>
+            <p>4 494 351 слушатель в месяц</p>
+            <a class="card__link" href="https://music.yandex.ru/artist/3095130" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </div>
+        </article>
+
+        <article class="artist-card">
+          <span class="rank">04</span>
+          <img class="artist-card__cover" src="img/Icegergert.jpg" alt="Артист Icegergert">
+          <div class="artist-card__body">
+            <h3>Icegergert</h3>
+            <p>8 335 278 слушателей в месяц</p>
+            <a class="card__link" href="https://music.yandex.ru/artist/11307507" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </div>
+        </article>
+
+        <article class="artist-card">
+          <span class="rank">05</span>
+          <img class="artist-card__cover" src="img/gone_fludd.webp" alt="Артист GONE.Fludd">
+          <div class="artist-card__body">
+            <h3>GONE.Fludd</h3>
+            <p>3 808 372 слушателя в месяц</p>
+            <a class="card__link" href="https://music.yandex.ru/artist/4865954" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Номинация 2: топ-5 треков года (ГРИД) -->
+    <section class="section section--grid" id="tracks">
+      <div class="section__head">
+        <p class="section__kicker">Номинация 02</p>
+        <h2 class="section__title">Топ-5 треков года</h2>
+        <p class="section__lead">Пять композиций, которые определяли звук 2026-го. Статистика — лайки альбомов в Яндекс Музыке.</p>
+      </div>
+
+      <div class="track-grid">
+        <article class="track-card track-card--featured">
+          <span class="rank rank--gold">01</span>
+          <span class="tag tag--accent">Трек года</span>
+          <img class="track-card__art" src="img/красивое зло.png" alt="Обложка альбома «Красивое Зло» — трек «Династия»">
+          <h3>Династия</h3>
+          <p>40 905 лайков альбома</p>
+          <footer class="card__foot">
+            <span>VILLIAN и madk1d · ≈3,6 млн роликов в TikTok</span>
+            <a class="card__link" href="https://music.yandex.ru/album/43177815/track/153919218" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="track-card">
+          <span class="rank">02</span>
+          <span class="tag">Хит</span>
+          <img class="track-card__art" src="img/8 mile.webp" alt="Обложка трека «8 миля»">
+          <h3>8 миля</h3>
+          <p>23 151 лайков альбома</p>
+          <footer class="card__foot">
+            <span>madk1d и VILLIAN · клип снят за 3 часа</span>
+            <a class="card__link" href="https://music.yandex.ru/album/40642889/track/148176491" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="track-card">
+          <span class="rank">03</span>
+          <span class="tag">Лирика</span>
+          <img class="track-card__art" src="img/партизан.jpe" alt="Обложка альбома «Партизан» — трек «Живая вода»">
+          <h3>Живая вода</h3>
+          <p>92 284 лайков альбома</p>
+          <footer class="card__foot">
+            <span>Хаски · клип вышел в 2026 году</span>
+            <a class="card__link" href="https://music.yandex.ru/album/39392314/track/145550519" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="track-card">
+          <span class="rank">04</span>
+          <span class="tag">Трэп</span>
+          <img class="track-card__art" src="img/глаз бога.webp" alt="Обложка трека «Глаз Бога»">
+          <h3>Глаз Бога</h3>
+          <p>62 749 лайков альбома</p>
+          <footer class="card__foot">
+            <span>Icegergert · релиз 13 февраля 2026</span>
+            <a class="card__link" href="https://music.yandex.ru/album/40626387" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="track-card">
+          <span class="rank">05</span>
+          <span class="tag">Север</span>
+          <img class="track-card__art" src="img/любовь и ракеты.webp" alt="Обложка альбома «Любовь и Ракеты, Ч.1» — трек «Мурманск»">
+          <h3>Мурманск</h3>
+          <p>46 831 лайков альбома</p>
+          <footer class="card__foot">
+            <span>GONE.Fludd · 2:06 · релиз 13 ноября 2026</span>
+            <a class="card__link" href="https://music.yandex.ru/album/44874492/track/158085924" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Номинация 3: топ-5 альбомов года (ГРИД) -->
+    <section class="section section--albums" id="albums">
+      <div class="section__head">
+        <p class="section__kicker">Номинация 03</p>
+        <h2 class="section__title">Топ-5 альбомов года</h2>
+        <p class="section__lead">Лайки альбомов — данные Яндекс Музыки.</p>
+      </div>
+
+      <div class="album-grid">
+        <article class="album-card album-card--featured">
+          <span class="rank rank--gold">01</span>
+          <span class="winner">Победитель</span>
+          <img class="album-card__art" src="img/slaang.png" alt="Обложка альбома SLAANG">
+          <h3>SLAANG</h3>
+          <p>108 971 лайков</p>
+          <footer class="card__foot">
+            <span>Aarne и Toxi$ · 16 треков · 7 ноября 2025</span>
+            <a class="card__link" href="https://music.yandex.ru/album/39037296" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="album-card">
+          <span class="rank">02</span>
+          <span class="tag">Трэп</span>
+          <img class="album-card__art" src="img/красивое зло.png" alt="Обложка альбома «Красивое Зло»">
+          <h3>Красивое Зло</h3>
+          <p>40 905 лайков</p>
+          <footer class="card__foot">
+            <span>VILLIAN · 7 треков · 24 июля 2026</span>
+            <a class="card__link" href="https://music.yandex.ru/album/43177815" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="album-card">
+          <span class="rank">03</span>
+          <span class="tag">Р'n'B</span>
+          <img class="album-card__art" src="img/платина.jpe" alt="Обложка альбома «Платина»">
+          <h3>Платина</h3>
+          <p>12 603 лайков</p>
+          <footer class="card__foot">
+            <span>Платина · одноимённый альбом</span>
+            <a class="card__link" href="https://music.yandex.ru/album/40890645" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="album-card">
+          <span class="rank">04</span>
+          <span class="tag">Лирика</span>
+          <img class="album-card__art" src="img/любовь и ракеты.webp" alt="Обложка альбома «Любовь и Ракеты, Ч.1»">
+          <h3>Любовь и Ракеты, Ч.1</h3>
+          <p>46 831 лайков</p>
+          <footer class="card__foot">
+            <span>GONE.Fludd · 13 ноября 2026</span>
+            <a class="card__link" href="https://music.yandex.ru/album/44874492" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+
+        <article class="album-card">
+          <span class="rank">05</span>
+          <span class="tag">Инди</span>
+          <img class="album-card__art" src="img/партизан.jpe" alt="Обложка альбома «Партизан»">
+          <h3>Партизан</h3>
+          <p>92 284 лайков</p>
+          <footer class="card__foot">
+            <span>Хаски · в альбоме — «Живая вода»</span>
+            <a class="card__link" href="https://music.yandex.ru/album/39392314" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Специальные номинации -->
+    <section class="section section--special" id="special">
+      <div class="section__head">
+        <p class="section__kicker">Номинации 04–06</p>
+        <h2 class="section__title">Специальные призы</h2>
+        <p class="section__lead">Отдельные номинации для тех, кто удивил, стал мемом и держал живой звук.</p>
+      </div>
+
+      <div class="special-grid">
+        <article class="special-card special-card--break">
+          <span class="tag tag--accent">Прорыв года</span>
+          <img class="special-card__art" src="img/villian.webp" alt="Артист VILLIAN">
+          <h3>VILLIAN</h3>
+          <p>Новичок года: совместный с madk1d трек «8 миля» выстрелил в начале сезона и не отпускал чарт до конца.</p>
+          <a class="special-card__link" href="https://music.yandex.ru/artist/24322167" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+        </article>
+
+        <article class="special-card special-card--meme">
+          <span class="tag tag--accent">Мем песни года</span>
+          <img class="special-card__art" src="img/verity.webp" alt="Обложка «Верити»">
+          <h3>Верити</h3>
+          <p>Песня, которую вырезали в тысячи роликов. Самый узнаваемый звук года в соцсетях.</p>
+          <span class="special-card__note">Победитель номинации</span>
+          <a class="special-card__link" href="https://music.yandex.ru/album/43174451/track/153910904" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+        </article>
+
+        <article class="special-card special-card--group">
+          <span class="tag tag--accent">Группа года</span>
+          <img class="special-card__art" src="img/cupsize.jpeg" alt="Группа Cupsize (Капсайз)">
+          <h3>Cupsize</h3>
+          <p>Капсайз — российская инди-рок-группа: эксперименты с хип-хопом, гиперпопом и альтернативой.</p>
+          <span class="special-card__note">Победитель номинации</span>
+          <a class="special-card__link" href="https://music.yandex.ru/artist/10946087" target="_blank" rel="noopener noreferrer">Яндекс Музыка →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- О премии -->
+    <section class="section section--about" id="about">
+      <div class="about__inner">
+        <p class="section__kicker">О премии</p>
+        <blockquote>“Мы не гнались за цифрами. Мы искали треки, к которым хочется возвращаться.”</blockquote>
+        <p class="about__text">В номинации TOP26 вошли <strong>15 работ в трёх топ-пятёрках</strong> и три специальных приза. Победителей определяли по трём критериям: прослушивания, время в чарте и голоса редакции.</p>
+        <ul class="criteria">
+          <li><strong>40%</strong> — прослушивания</li>
+          <li><strong>35%</strong> — недели в топе</li>
+          <li><strong>25%</strong> — выбор редакции</li>
+        </ul>
+        <p class="about__date">Номинации обновлены: <time datetime="2026-12-01">1 декабря 2026</time></p>
+        <a class="btn btn--primary" href="mailto:hi@top26.example">Прислать трек в редакцию</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> TOP26. Номинации музыкального года.</p>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+
+  <div class="hint" id="hint" role="status">Прорыв года — VILLIAN, трек года — «Династия» 🎧</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
